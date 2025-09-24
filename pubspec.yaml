@@ -1,0 +1,65 @@
+name: temp_pickwin
+description: "Aplicación de quinielas"
+
+publish_to: 'none'
+
+version: 0.0.2+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'  # Actualizado para Dart 3
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase
+  firebase_auth: ^5.5.2
+  firebase_core: ^3.13.0
+  cloud_firestore: ^5.6.6
+  firebase_storage: ^12.4.5
+  firebase_database: ^11.3.5
+  firebase_messaging: ^15.2.0  # Añadido para notificaciones
+  cloud_functions: ^5.4.0
+  firebase_app_check: ^0.3.2+5
+  
+  # Autenticación
+  google_sign_in: ^6.2.0
+
+  # Utilidades
+  intl: ^0.20.2
+  image_picker: ^1.1.2
+  flutter_stripe: ^11.5.0
+  http: ^1.3.0  # Necesario para APIs
+  url_launcher: ^6.2.5
+  flutter_custom_tabs: ^2.0.0
+  video_player: ^2.2.18
+  app_links: ^6.4.0
+
+  # UI
+  cupertino_icons: ^1.0.8
+  flutter_svg: ^2.0.10+1  # Recomendado para íconos
+  webview_flutter: ^4.11.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/avatar_placeholder.png
+    - assets/google_logo.png
+    - assets/LogoAnimado.mp4
+    - assets/LogoCopa.png
+    - assets/LogoG.png
+    - assets/LogoSinEslogan.png
+    - assets/imagesEquipos/
+
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/LogoQuiniGoldClubFondoNegro.png" 
